@@ -1,0 +1,136 @@
+{
+  "accounts": {
+    "1932474048": {
+      "akun_001": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS41NjAxNzYwIiwiZXhwIjoxNzY3MTQ5ODcwLCJ1c2VySWQiOiIzNTU3MzQyIn0.v6lCFIQD9297pSIZIQeYkS82qxTxQNVYQd-b-QnESfidpA4iwck_Q2_5p-tDjWQreVm0k8v0h060-8Up16PzkA",
+        "device_id": "",
+        "alias": "akun_001",
+        "added_time": "2025-12-24T07:40:03.746650",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "eust106xbe"
+      }
+    },
+    "7460553836": {
+      "akun_001": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY0ODIxIiwiZXhwIjoxNzY3NDQzMzAwLCJ1c2VySWQiOiI0MTkwOTAyIn0.bdxSOMvsEBONdBtMbpDtyBPApT2PHEiZsmSKVZD5KDZJh_NtGYekGSHdARq6YSYBbw7zU0dqlCui_SQoRs2yBQ",
+        "device_id": "",
+        "alias": "akun_001",
+        "added_time": "2026-01-03T17:43:40.907724",
+        "total_votes": 4,
+        "last_used": "2026-01-03T17:46:54.517592",
+        "is_active": true,
+        "nickname": "fety.duva"
+      },
+      "akun_003": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY0ODU0IiwiZXhwIjoxNzY3NDQzMzA4LCJ1c2VySWQiOiI0MTkwOTI2In0.eclPsmrvgy3ACgTvSPFIZxdRugxpK6bMUtZPaglvPVQVnp5GiVxn-FcSX6l7-iiz2ZN18SeSkLYgpvSK-z0hxQ",
+        "device_id": "",
+        "alias": "akun_003",
+        "added_time": "2026-01-03T18:38:46.829254",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "foba.feso"
+      },
+      "akun_004": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY0ODc4IiwiZXhwIjoxNzY3NDQzMzE1LCJ1c2VySWQiOiI0MTkwOTQ1In0.249AbL8x6w3fyapcZ6wVEU3cbTnpKzCfEvLFgs7UOvfJEE4dcx4MXhrzX6_OvwrGFWcKqNzzaehLCCOtztPX7w",
+        "device_id": "",
+        "alias": "akun_004",
+        "added_time": "2026-01-03T18:38:46.829262",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "jubu.meky"
+      },
+      "akun_005": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY0OTA4IiwiZXhwIjoxNzY3NDQzMzIzLCJ1c2VySWQiOiI0MTkwOTY3In0.pTFQPnuWp-qNSkRyhJogh6I1l5FDOpgThISXBLrqz333WoIJ7J7NwYbxk8KGmyuhOlvbSV5d7tIYp9_09vL8yw",
+        "device_id": "",
+        "alias": "akun_005",
+        "added_time": "2026-01-03T18:38:46.829266",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "lowu.kuwo"
+      },
+      "akun_006": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY0OTM0IiwiZXhwIjoxNzY3NDQzMzMwLCJ1c2VySWQiOiI0MTkwOTg4In0.cmEfwkpHQt8T-_azNzZGZ9OCK2vWQ_Hk6Xoqto3SXCIj0gclOjINgGJCncRnoJOpkQvSYxM5NJKtJcYfvwBjWw",
+        "device_id": "",
+        "alias": "akun_006",
+        "added_time": "2026-01-03T18:38:46.829269",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "pevo.soha"
+      },
+      "akun_007": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY0OTY0IiwiZXhwIjoxNzY3NDQzMzM3LCJ1c2VySWQiOiI0MTkxMDEzIn0.hNGOuVMKX10S6FmlsUzjjX0MTQA1ykgzcSUU_5C3Y5sb3NF1-d0GLO3Wihc8k1mKG04jriWqLbYZtB0n2hs6GA",
+        "device_id": "",
+        "alias": "akun_007",
+        "added_time": "2026-01-03T18:38:46.829272",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "sadi.jahu"
+      },
+      "akun_008": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY0OTgzIiwiZXhwIjoxNzY3NDQzMzQzLCJ1c2VySWQiOiI0MTkxMDMxIn0.mZFXqjE1wHiHKRXImeLwfwLWSzqyZj41thNwMAbEYXrTiTBJTGT-IlC2-M_hOJLx_xa2anOsDRR6PqmoeE_TFg",
+        "device_id": "",
+        "alias": "akun_008",
+        "added_time": "2026-01-03T18:38:46.829276",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "zaki.ware"
+      },
+      "akun_010": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY1MDQxIiwiZXhwIjoxNzY3NDQzMzU3LCJ1c2VySWQiOiI0MTkxMDc3In0.3SZ94NdxpYdaY9157M97qyrFL9PSzjZHgYW-Un94xGtDGLZZc26eWh5mRfeXAyGcS6r_5T0100AsOh__5VIlHw",
+        "device_id": "",
+        "alias": "akun_010",
+        "added_time": "2026-01-03T18:38:46.829282",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "tato.muna"
+      }
+    },
+    "7260981983": {
+      "akun_001": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY0ODIxIiwiZXhwIjoxNzY3NDQzMzAwLCJ1c2VySWQiOiI0MTkwOTAyIn0.bdxSOMvsEBONdBtMbpDtyBPApT2PHEiZsmSKVZD5KDZJh_NtGYekGSHdARq6YSYBbw7zU0dqlCui_SQoRs2yBQ",
+        "device_id": "",
+        "alias": "akun_001",
+        "added_time": "2026-01-03T17:44:12.006027",
+        "total_votes": 6,
+        "last_used": "2026-01-03T17:47:48.336917",
+        "is_active": true,
+        "nickname": "fety.duva"
+      },
+      "akun_002": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY1MDE3IiwiZXhwIjoxNzY3NDQzMzUwLCJ1c2VySWQiOiI0MTkxMDU0In0.EoSp9wnMPIWIWigizpo7JcKdDdkHuBn-NyIetQuHeTlBrGuOZAbPfuSgWz2M8uK_biAoUMDd4NJq5imd_oNq-A",
+        "device_id": "",
+        "alias": "akun_002",
+        "added_time": "2026-01-03T18:21:30.226103",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "defe.gowy"
+      },
+      "akun_003": {
+        "token": "eyJhbGciOiJIUzUxMiJ9.eyJhdWQiOiJ1c2VyIiwiZGF0YSI6IjEuRS42NDY1MDY5IiwiZXhwIjoxNzY3NDQzMzY0LCJ1c2VySWQiOiI0MTkxMDk4In0.86ThZdfYiZUeCl3Gg0K08-Oym5MPiwxGyLmXO7q2EBWwgCc7hVveSQE43AFKraxjn2CJAD2gIgmDU5OnXz4O1Q",
+        "device_id": "",
+        "alias": "akun_003",
+        "added_time": "2026-01-03T18:21:30.226116",
+        "total_votes": 0,
+        "last_used": null,
+        "is_active": true,
+        "nickname": "tuge.guji"
+      }
+    }
+  },
+  "statistics": {
+    "total_votes_all_time": 251,
+    "active_users": 3,
+    "total_accounts": 12,
+    "last_vote_time": "2026-01-03T17:47:48.337037"
+  }
+}

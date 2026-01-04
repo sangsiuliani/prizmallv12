@@ -1,0 +1,12 @@
+{
+  "max_votes_per_account": 6,
+  "delay_between_votes": 2,
+  "delay_between_accounts": 5,
+  "use_proxies": true,
+  "retry_on_failure": true,
+  "max_retries": 3,
+  "admin_user_ids": [],
+  "auto_restart": false,
+  "timeout_seconds": 30,
+  "ad_watching": true
+}
